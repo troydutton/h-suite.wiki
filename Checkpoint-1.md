@@ -4,7 +4,7 @@ Project Name: H-Suite
 Team Members: Luca Macesanu, Jasper Tan, Jibran Cutlerywala, Yuvraj Khullar, Haakon Mongstad, and Troy Dutton
 
 Sprint Velocity: [Sprint SpreadSheet](https://docs.google.com/spreadsheets/d/1-0WTfA0dfXHsokPYtJpIqGgd96833GB-rNzwt9eWTfA/edit?usp=sharing)  
-Github: [Github Wiki](https://github.com/Bushvacka/H-Suite)
+Github: [Github Code](https://github.com/Bushvacka/H-Suite)
 
 ## Collaboration Tools:
 * Discord Server - Communication
